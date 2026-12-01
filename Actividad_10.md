@@ -79,6 +79,7 @@ Al iniciar el programa, se despliega el siguiente menú interactivo del programa
 A continuación se proporcionaran capturas de pantalla de cómo funciona el programa.
 
 * **Ejecución del menú principal y registro de alumnos:**
+  
   ![Menú Principal y Registro](img/Captura_1.png)
 
 * **Consultas del programa y modificación de registros:**
