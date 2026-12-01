@@ -83,12 +83,14 @@ A continuación se proporcionaran capturas de pantalla de cómo funciona el prog
   ![Menú Principal y Registro](img/Captura_1.png)
 
 * **Consultas del programa y modificación de registros:**
+  
   ![Listado y Actualización](img/Captura_2.png)  
   ![Listado y Actualización](img/Captura_3.png)  
   ![Listado y Actualización](img/Captura_4.png)
   ![Listado y Actualización](img/Captura_5.png)
 
 * **Salir del programa:**
+  
 ![Listado y Actualización](img/Captura_6.png)
 
 
